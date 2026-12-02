@@ -32,6 +32,10 @@ A collection of ready-to-use starter kits for different kinds of projects. Each 
   * Expo, React Native Paper, and React Native Web with adaptive navigation and a component gallery.
   * Supports Android, iOS, and web.
 
+* **[expo-native-web-paper-electron](expo-native-web-paper-electron/)**
+
+  * The React Native Paper gallery starter with an Electron desktop shell and installer tooling.
+
 * **expo-native-web-tamagui**
   
   * Expo React Native starter using Tamagui.
