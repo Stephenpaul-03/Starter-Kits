@@ -1,0 +1,7 @@
+{
+  "name": "Starter",
+  "slug": "starter",
+  "scheme": "starter",
+  "androidPackage": "com.stephenpaul.starter",
+  "iosBundleIdentifier": "com.stephenpaul.starter"
+}
